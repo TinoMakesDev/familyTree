@@ -1,4 +1,4 @@
-<img width="413" height="61" alt="image" src="https://github.com/user-attachments/assets/dcc0c35f-4763-4030-8676-f89ea0e4f7da" /># 🌳 Family Tree & Album Builder
+🌳 Family Tree & Album Builder
 
 A private, offline, single-file web app for building a family tree and polaroid-style photo albums — your data never leaves your computer.
 
