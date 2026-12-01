@@ -7,7 +7,7 @@ A private, offline, single-file web app for building a family tree and polaroid-
 [![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)]()
 [![Offline](https://img.shields.io/badge/offline-100%25-brightgreen)]()
 
-👉 **[🚀 Launch the App](Family_Tree.html)** 👈
+👉 **[🚀 Launch the App](index.html)** 👈
 
 ![Family tree canvas](images/01-tree-canvas.png)
 
