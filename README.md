@@ -1,4 +1,4 @@
-# 🌳 Family Tree & Album Builder
+<img width="413" height="61" alt="image" src="https://github.com/user-attachments/assets/dcc0c35f-4763-4030-8676-f89ea0e4f7da" /># 🌳 Family Tree & Album Builder
 
 A private, offline, single-file web app for building a family tree and polaroid-style photo albums — your data never leaves your computer.
 
@@ -7,7 +7,7 @@ A private, offline, single-file web app for building a family tree and polaroid-
 [![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)]()
 [![Offline](https://img.shields.io/badge/offline-100%25-brightgreen)]()
 
-👉 **[🚀 Launch the App]((https://tinomakesdev.github.io/familyTree/))** 👈
+👉 **[🚀 Launch the App](https://tinomakesdev.github.io/familyTree/index.html)** 👈
 
 ![Family tree canvas](images/01-tree-canvas.png)
 
